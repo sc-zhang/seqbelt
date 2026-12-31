@@ -14,7 +14,7 @@ All remaining functionality uses only the Python standard library; no other thir
 
 ## Installation
 
-Clone or copy the `seqbelt/` directory, then either run the executable in place:
+Clone or copy this repo, then either run the executable in place:
 
 ```bash
 cd seqbelt

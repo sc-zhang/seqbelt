@@ -1,5 +1,3 @@
-<div align="center">
-
 # seqbelt
 
 **A lightweight command-line toolkit that brings utilities for sequence, annotation, assembly, variant, and comparative-genomics data processing.**

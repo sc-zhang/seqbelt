@@ -1,0 +1,15 @@
+#!/usr/bin/env python3
+"""Unified command-line entry point for seqbelt. Runs directly without installation."""
+import os
+import sys
+
+# Avoid creating __pycache__ in the source tree.
+sys.dont_write_bytecode = True
+
+# Add the project directory to the module search path when executed as a script.
+sys.path.insert(0, os.path.dirname(os.path.realpath(__file__)))
+
+from seqbelt_core.cli import main
+
+if __name__ == "__main__":
+    sys.exit(main())
